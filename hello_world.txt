@@ -1,1 +1,5 @@
 Hi, this is a test repository to practice my Git skills.
+
+Update 26/04/2026
+
+I continue to use Git to help explore the possibilities that comes with using DVCS (Distributed Version Control System)
